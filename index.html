@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature Palette Extractor</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/color-thief/2.3.0/color-thief.umd.js"></script>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding: 50px; }
+        img { max-width: 400px; border-radius: 8px; margin-top: 20px; display: none; }
+        #palette { margin-top: 20px; display: flex; justify-content: center; gap: 10px; }
+        .color-block { width: 60px; height: 60px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body>
+
+    <h2>Upload a Sunset</h2>
+    <input type="file" id="imageUpload" accept="image/*">
+    <br>
+    <img id="sourceImage" crossorigin="anonymous">
+    <div id="palette"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
