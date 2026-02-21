@@ -13,12 +13,21 @@
     </style>
 </head>
 <body>
-
     <h2>Upload a Sunset</h2>
     <input type="file" id="imageUpload" accept="image/*">
     <br>
     <img id="sourceImage" crossorigin="anonymous">
+    
     <div id="palette"></div>
+
+    <div id="merch-preview" style="margin-top: 40px; display: none;">
+        <h3>Your Custom Merch</h3>
+        <svg width="250" height="250" viewBox="0 0 100 100">
+            <path id="shirt-body" fill="#e0e0e0" d="M 25 20 L 75 20 L 90 45 L 75 55 L 70 35 L 70 95 L 30 95 L 30 35 L 25 55 L 10 45 Z" />
+            <path id="shirt-accent" fill="#b0b0b0" d="M 35 20 Q 50 35 65 20 Z" />
+            <circle id="shirt-graphic" cx="50" cy="55" r="15" fill="#808080" />
+        </svg>
+    </div>
 
     <script src="app.js"></script>
 </body>
